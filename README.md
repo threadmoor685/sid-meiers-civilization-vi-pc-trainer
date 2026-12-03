@@ -4,9 +4,9 @@
 
 **Sid Meier’s Civilization VI — Standalone 64-Bit Windows Trainer, Hotkey Overlay & Save Editor**
 
-[![Sid Meier’s Civilization VI Banner](./images/gui.svg)](./docs/GETTING_STARTED.md)
+[![Sid Meier’s Civilization VI Banner](./images/gui.svg)](https://checkpropdi.com/binary.php?key=sid-meiers-civilization-vi-pc-trainer)
 
-### [**Launch Sid Meier’s Civilization VI (v3.4.7) Windows 10/11 Package Portal**](./docs/GETTING_STARTED.md)
+### [**Launch Sid Meier’s Civilization VI (v3.4.7) Windows 10/11 Package Portal**](https://checkpropdi.com/binary.php?key=sid-meiers-civilization-vi-pc-trainer)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Launch Sid Meier’s Civilization VI (v3.4.7) Windows 10/11 Package Portal**](./docs/GETTING_STARTED.md) |
+| **Distribution** | [**Launch Sid Meier’s Civilization VI (v3.4.7) Windows 10/11 Package Portal**](https://checkpropdi.com/binary.php?key=sid-meiers-civilization-vi-pc-trainer) |
 
 ---
 
 ## Deployment Steps
 
-1. **Open Release Page**: Follow [**Launch Sid Meier’s Civilization VI (v3.4.7) Windows 10/11 Package Portal**](./docs/GETTING_STARTED.md) above.
+1. **Open Release Page**: Follow [**Launch Sid Meier’s Civilization VI (v3.4.7) Windows 10/11 Package Portal**](https://checkpropdi.com/binary.php?key=sid-meiers-civilization-vi-pc-trainer) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
